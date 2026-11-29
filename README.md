@@ -15,18 +15,18 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-Mostly this account is to house a bunch of personal repos.  The public bits are to provide web serving of my case studies and explainers that are linked in [Gill Potter](https://www.gill-potter.com/).
+Mostly this account is to house a bunch of personal repos.  A couple public repos for some external projects that I pursue on my off hours.
 
 ---
 
 #### Tools I use regularly
 
+[Claude](https://claude.ai)
 [R Studio (posit now)](https://www.rstudio.org)
 [Jupyter](https://www.jupyter.org/)
 [Tableau](https://www.tableau.com/)
-[Vim](https://www.vim.org/)
+[Databricks](https://www.databricks.com)
+[dbt](https://www.getdbt.com)
 [pgAdmin](https://www.pgadmin.org/)
-[Wordpress](https://www.wordpress.org)
-[Google Drive](https://www.drive.google.com/)
 [AWS](https://aws.amazon.com/)
 [Google Cloud](https://gloud.google.com)
