@@ -30,3 +30,9 @@ Mostly this account is to house a bunch of personal repos.  A couple public repo
 [pgAdmin](https://www.pgadmin.org/)
 [AWS](https://aws.amazon.com/)
 [Google Cloud](https://gloud.google.com)
+
+---
+
+#### Interesting Personal Projects under development
+A project extending work my father started a [rebuild of expungeKY.com](https://expungeky.gill-potter.com)
+A policy impact analysis [Who Bears It](https://next-10.gill-potter.com)
