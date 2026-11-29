@@ -21,7 +21,7 @@ Mostly this account is to house a bunch of personal repos.  A couple public repo
 
 #### Tools I use regularly
 
-[Claude](https://claude.ai)
+[Claude](https://claude.ai) \
 [R Studio (posit now)](https://www.rstudio.org)
 [Jupyter](https://www.jupyter.org/)
 [Tableau](https://www.tableau.com/)
